@@ -1,0 +1,15 @@
+{
+  "description": "Centraliza las solicitudes académicas y administrativas de estudiantes IDAT, con seguimiento de tickets, respuestas, notificaciones y herramientas de gestión para asesores.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": true
+  },
+  "title": "IDAT Te Acompaña Versión 2 | Portal académico",
+  "language": "es",
+  "icons": {
+    "icon": "/favicon.png"
+  }
+}
